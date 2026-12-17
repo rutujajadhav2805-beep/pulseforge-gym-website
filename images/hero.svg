@@ -1,0 +1,11 @@
+<svg viewBox="0 0 520 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dumbbell with heartbeat line"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c6ff3d"/><stop offset="1" stop-color="#7fb800"/></linearGradient></defs>
+<circle cx="260" cy="230" r="196" fill="#10131a" stroke="#2a2f3d" stroke-width="2"/>
+<circle cx="260" cy="230" r="150" fill="none" stroke="#2a2f3d" stroke-dasharray="6 10"/>
+<g transform="rotate(-25 260 230)">
+<rect x="170" y="220" width="180" height="22" rx="11" fill="#a3abbd"/>
+<rect x="120" y="170" width="50" height="122" rx="12" fill="url(#g)"/><rect x="88" y="190" width="36" height="82" rx="9" fill="#ff6b35"/>
+<rect x="350" y="170" width="50" height="122" rx="12" fill="url(#g)"/><rect x="396" y="190" width="36" height="82" rx="9" fill="#ff6b35"/>
+</g>
+<path d="M50 390h110l24-52 36 94 34-70 24 28h190" fill="none" stroke="#c6ff3d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="440" cy="80" r="10" fill="#ff6b35"/><circle cx="76" cy="120" r="6" fill="#c6ff3d"/><circle cx="470" cy="300" r="5" fill="#c6ff3d"/>
+</svg>

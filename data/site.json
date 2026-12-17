@@ -1,0 +1,30 @@
+{
+  "name": "PulseForge Fitness Studio",
+  "tagline": "Build your strongest self",
+  "phone": "+91 98XXX XXXXX",
+  "email": "hello@pulseforge.example",
+  "address": "12 Fitness Lane, Main Road, Your City",
+  "hours": [
+    { "label": "Mon – Sat", "time": "5:30 AM – 10:00 PM" },
+    { "label": "Sunday", "time": "7:00 AM – 12:00 PM" }
+  ],
+  "stats": [
+    { "value": 1200, "suffix": "+", "label": "Active members" },
+    { "value": 25, "suffix": "", "label": "Classes every week" },
+    { "value": 12, "suffix": "", "label": "Certified trainers" },
+    { "value": 8, "suffix": "", "label": "Years of experience" }
+  ],
+  "services": [
+    { "icon": "bi-lightning-charge-fill", "title": "Strength training", "text": "Barbell, dumbbell and machine training with structured progressions." },
+    { "icon": "bi-fire", "title": "HIIT & cardio", "text": "High-energy conditioning classes that boost stamina and burn fat." },
+    { "icon": "bi-flower1", "title": "Yoga & mobility", "text": "Improve flexibility, posture and recovery with guided sessions." },
+    { "icon": "bi-person-check-fill", "title": "Personal training", "text": "One-on-one coaching tailored to your goals, schedule and body." },
+    { "icon": "bi-egg-fried", "title": "Nutrition coaching", "text": "Practical meal plans from certified dietitians, no crash diets." },
+    { "icon": "bi-heart-pulse-fill", "title": "Recovery zone", "text": "Stretching area, foam rollers and guided cooldowns to keep you training." }
+  ],
+  "values": [
+    { "icon": "bi-bullseye", "title": "Consistency over intensity", "text": "Small, repeatable habits beat occasional extremes. We help you build both." },
+    { "icon": "bi-shield-check", "title": "Safety first", "text": "Proper form, sensible progressions and trainers who watch every rep." },
+    { "icon": "bi-people-fill", "title": "Everyone belongs", "text": "All ages, all levels, all backgrounds. No judgement, ever." }
+  ]
+}

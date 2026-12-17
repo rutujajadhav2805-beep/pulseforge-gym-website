@@ -1,0 +1,7 @@
+{
+  "name": "pulseforge-gym",
+  "version": "1.0.0",
+  "description": "PulseForge Fitness Studio – Bootstrap 5 + vanilla JS gym website",
+  "scripts": { "start": "npx serve ." },
+  "license": "MIT"
+}

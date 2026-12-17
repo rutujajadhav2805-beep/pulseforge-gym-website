@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | PulseForge Fitness Studio</title>
+  <meta name="description" content="Contact PulseForge Fitness Studio: address, phone, hours and message form.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <script>try{document.documentElement.setAttribute("data-bs-theme",localStorage.getItem("pf-theme")||"dark")}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+
+  <section class="banner"><div class="container">
+    <h1>Contact Us</h1>
+    <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Contact</li></ol></nav>
+  </div></section>
+
+  <main>
+  <section class="section"><div class="container"><div class="row g-4 g-lg-5">
+    <div class="col-lg-5">
+      <span class="kicker">Get in touch</span><h2>Let's <em>talk</em></h2>
+      <p class="sub mb-4">Questions about memberships, classes or personal training? Send a message or drop by.</p>
+      <ul class="list-unstyled">
+        <li class="d-flex gap-3 mb-3"><div class="icon-box mb-0 flex-shrink-0"><i class="bi bi-geo-alt-fill"></i></div><div><strong>Address</strong><br><span class="text-muted">12 Fitness Lane, Main Road, Your City</span></div></li>
+        <li class="d-flex gap-3 mb-3"><div class="icon-box mb-0 flex-shrink-0"><i class="bi bi-telephone-fill"></i></div><div><strong>Phone</strong><br><span class="text-muted">+91 98XXX XXXXX</span></div></li>
+        <li class="d-flex gap-3 mb-3"><div class="icon-box mb-0 flex-shrink-0"><i class="bi bi-envelope-fill"></i></div><div><strong>Email</strong><br><span class="text-muted">hello@pulseforge.example</span></div></li>
+        <li class="d-flex gap-3"><div class="icon-box mb-0 flex-shrink-0"><i class="bi bi-clock-fill"></i></div><div><strong>Hours</strong><br><span class="text-muted">Mon – Sat: 5:30 AM – 10:00 PM<br>Sunday: 7:00 AM – 12:00 PM</span></div></li>
+      </ul>
+    </div>
+    <div class="col-lg-7">
+      <form id="contactForm" class="panel" novalidate>
+        <div class="row g-3">
+          <div class="col-md-6"><label class="form-label" for="cname">Name</label>
+            <input class="form-control" id="cname" name="cname" required minlength="2" autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+          <div class="col-md-6"><label class="form-label" for="cemail">Email</label>
+            <input class="form-control" id="cemail" name="cemail" type="email" required autocomplete="email"><div class="invalid-feedback">Enter a valid email.</div></div>
+          <div class="col-12"><label class="form-label" for="subject">Subject</label>
+            <select class="form-select" id="subject" name="subject" required>
+              <option value="">Choose…</option><option>Membership</option><option>Personal training</option><option>Class question</option><option>Other</option></select>
+            <div class="invalid-feedback">Pick a subject.</div></div>
+          <div class="col-12"><label class="form-label" for="message">Message</label>
+            <textarea class="form-control" id="message" name="message" rows="5" required minlength="10"></textarea>
+            <div class="invalid-feedback">Write at least 10 characters.</div></div>
+          <div class="col-12"><button class="btn btn-lime btn-lg" type="submit"><i class="bi bi-send me-2"></i>Send message</button></div>
+        </div>
+      </form>
+    </div>
+  </div></div></section>
+  </main>
+  <div id="site-footer"></div>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

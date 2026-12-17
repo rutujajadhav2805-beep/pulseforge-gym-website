@@ -1,0 +1,288 @@
+/* ==========================================================
+   PulseForge Fitness – custom styles (on top of Bootstrap 5)
+   1. Theme variables   2. Base   3. Navbar   4. Hero & banners
+   5. Cards & sections  6. Components   7. Utilities & animation
+   ========================================================== */
+
+/* ---------- 1. THEME VARIABLES ---------- */
+:root,
+[data-bs-theme="dark"] {
+  --pf-bg: #0e1014;
+  --pf-bg-2: #151821;
+  --pf-card: #1b1f2a;
+  --pf-line: #2a2f3d;
+  --pf-text: #f2f4f8;
+  --pf-muted: #a3abbd;
+  --pf-lime: #c6ff3d;
+  --pf-lime-dark: #a8e01f;
+  --pf-orange: #ff6b35;
+  --pf-on-lime: #0e1014;
+  --pf-head: "Barlow Condensed", Impact, "Arial Narrow", sans-serif;
+
+  --bs-body-bg: var(--pf-bg);
+  --bs-body-color: var(--pf-text);
+  --bs-body-font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bs-border-color: var(--pf-line);
+  --bs-link-color-rgb: 198, 255, 61;
+  --bs-link-hover-color-rgb: 168, 224, 31;
+  --bs-secondary-color: var(--pf-muted);
+}
+[data-bs-theme="light"] {
+  --pf-bg: #f6f7fb;
+  --pf-bg-2: #ffffff;
+  --pf-card: #ffffff;
+  --pf-line: #dfe3ec;
+  --pf-text: #14171f;
+  --pf-muted: #5b6475;
+  --pf-lime: #5c8a00;
+  --pf-lime-dark: #4a7000;
+  --pf-orange: #e0511b;
+  --pf-on-lime: #ffffff;
+
+  --bs-body-bg: var(--pf-bg);
+  --bs-body-color: var(--pf-text);
+  --bs-border-color: var(--pf-line);
+  --bs-link-color-rgb: 92, 138, 0;
+  --bs-link-hover-color-rgb: 74, 112, 0;
+  --bs-secondary-color: var(--pf-muted);
+}
+
+/* ---------- 2. BASE ---------- */
+html { scroll-behavior: smooth; }
+body { line-height: 1.65; }
+h1, h2, h3, h4, .pf-display {
+  font-family: var(--pf-head);
+  text-transform: uppercase;
+  letter-spacing: .02em;
+  line-height: 1.05;
+}
+h2 { font-size: clamp(2rem, 4vw, 3rem); }
+em.hl, h1 em, h2 em { color: var(--pf-lime); font-style: normal; }
+a { text-decoration: none; }
+.text-muted, .text-body-secondary { color: var(--pf-muted) !important; }
+.kicker {
+  display: inline-block; color: var(--pf-lime); font-weight: 700;
+  letter-spacing: .2em; font-size: .8rem; text-transform: uppercase; margin-bottom: .5rem;
+}
+.section { padding: 84px 0; }
+.section-alt { background: var(--pf-bg-2); }
+.sub { color: var(--pf-muted); max-width: 620px; }
+.text-center .sub { margin-inline: auto; }
+:focus-visible { outline: 3px solid var(--pf-lime); outline-offset: 2px; }
+
+/* Buttons – override Bootstrap primary with the brand lime */
+.btn-lime {
+  --bs-btn-color: var(--pf-on-lime);
+  --bs-btn-bg: var(--pf-lime);
+  --bs-btn-border-color: var(--pf-lime);
+  --bs-btn-hover-color: var(--pf-on-lime);
+  --bs-btn-hover-bg: var(--pf-lime-dark);
+  --bs-btn-hover-border-color: var(--pf-lime-dark);
+  --bs-btn-active-bg: var(--pf-lime-dark);
+  --bs-btn-active-border-color: var(--pf-lime-dark);
+  --bs-btn-active-color: var(--pf-on-lime);
+  font-weight: 700; letter-spacing: .02em;
+}
+.btn-outline-lime {
+  --bs-btn-color: var(--pf-lime);
+  --bs-btn-border-color: var(--pf-lime);
+  --bs-btn-hover-color: var(--pf-on-lime);
+  --bs-btn-hover-bg: var(--pf-lime);
+  --bs-btn-hover-border-color: var(--pf-lime);
+  --bs-btn-active-color: var(--pf-on-lime);
+  --bs-btn-active-bg: var(--pf-lime);
+  font-weight: 700;
+}
+
+/* ---------- 3. NAVBAR ---------- */
+.pf-nav {
+  background: color-mix(in srgb, var(--pf-bg) 92%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--pf-line);
+}
+.brand { display: inline-flex; align-items: center; gap: .55rem; color: var(--pf-text); }
+.brand img { height: 34px; width: 34px; }
+.brand-text { font-family: var(--pf-head); font-size: 1.7rem; letter-spacing: .04em; line-height: 1; font-weight: 700; }
+.brand-text b { color: var(--pf-lime); font-weight: 700; }
+.brand:hover { color: var(--pf-text); }
+.pf-nav .nav-link { font-weight: 500; color: var(--pf-muted); }
+.pf-nav .nav-link:hover,
+.pf-nav .nav-link.active { color: var(--pf-lime); }
+.pf-nav .navbar-toggler { border-color: var(--pf-line); }
+.pf-nav .navbar-toggler-icon { filter: var(--pf-toggler-filter, invert(1)); }
+[data-bs-theme="light"] .pf-nav .navbar-toggler-icon { --pf-toggler-filter: none; }
+.theme-toggle {
+  border: 1px solid var(--pf-line); background: transparent; color: var(--pf-text);
+  width: 40px; height: 40px; border-radius: 50%;
+}
+.theme-toggle:hover { border-color: var(--pf-lime); color: var(--pf-lime); }
+
+/* ---------- 4. HERO & PAGE BANNERS ---------- */
+.hero {
+  padding: 90px 0 70px;
+  background:
+    radial-gradient(900px 400px at 85% 0%, color-mix(in srgb, var(--pf-lime) 14%, transparent), transparent 60%),
+    radial-gradient(700px 400px at 0% 100%, color-mix(in srgb, var(--pf-orange) 12%, transparent), transparent 60%);
+}
+.hero h1 { font-size: clamp(3rem, 8vw, 5.6rem); }
+.hero .lead { color: var(--pf-muted); max-width: 540px; }
+.hero-stat strong { display: block; font-family: var(--pf-head); font-size: 2.2rem; color: var(--pf-lime); line-height: 1; }
+.hero-stat > span { color: var(--pf-muted); font-size: .85rem; }
+.hero-art img { filter: drop-shadow(0 20px 40px rgba(0,0,0,.35)); animation: float 6s ease-in-out infinite; }
+@keyframes float { 50% { transform: translateY(-12px); } }
+
+.banner {
+  padding: 70px 0 54px; border-bottom: 1px solid var(--pf-line);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--pf-lime) 10%, var(--pf-bg-2)), var(--pf-bg-2));
+}
+.banner h1 { font-size: clamp(2.4rem, 6vw, 4rem); margin-bottom: .4rem; }
+.breadcrumb { --bs-breadcrumb-divider-color: var(--pf-muted); --bs-breadcrumb-item-active-color: var(--pf-muted); margin: 0; }
+
+/* ---------- 5. CARDS & SECTIONS ---------- */
+.pf-card {
+  background: var(--pf-card); border: 1px solid var(--pf-line); border-radius: 16px;
+  padding: 1.6rem; height: 100%;
+  transition: transform .25s, border-color .25s, box-shadow .25s;
+}
+.pf-card:hover { transform: translateY(-5px); border-color: var(--pf-lime); box-shadow: 0 14px 30px rgba(0,0,0,.18); }
+.pf-card h3 { font-size: 1.5rem; }
+.pf-card p { color: var(--pf-muted); margin-bottom: 0; }
+.icon-box {
+  width: 54px; height: 54px; border-radius: 14px; display: grid; place-items: center;
+  font-size: 1.5rem; margin-bottom: 1rem;
+  background: color-mix(in srgb, var(--pf-lime) 16%, transparent); color: var(--pf-lime);
+}
+
+/* Class cards */
+.class-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.class-card img { width: 100%; aspect-ratio: 400 / 260; object-fit: cover; }
+.class-card .body { padding: 1.3rem; display: flex; flex-direction: column; flex: 1; }
+.class-card .meta { color: var(--pf-muted); font-size: .88rem; }
+.badge-cat { text-transform: uppercase; letter-spacing: .08em; font-size: .7rem; }
+.badge-strength { background: var(--pf-lime); color: #0e1014; }
+.badge-cardio { background: var(--pf-orange); color: #fff; }
+.badge-mind { background: #8d6bff; color: #fff; }
+
+/* Trainer cards */
+.trainer-card { padding: 0; overflow: hidden; text-align: center; }
+.trainer-card img { width: 100%; aspect-ratio: 240 / 280; object-fit: cover; }
+.trainer-card .body { padding: 1.3rem; }
+.trainer-card .role { color: var(--pf-lime); font-weight: 600; font-size: .9rem; }
+.chip-sm { display: inline-block; font-size: .72rem; padding: .15rem .6rem; border: 1px solid var(--pf-line); border-radius: 99px; color: var(--pf-muted); margin: 2px; }
+
+/* Pricing */
+.plan.popular { border-color: var(--pf-lime); position: relative; }
+.plan .ribbon {
+  position: absolute; top: -13px; left: 50%; transform: translateX(-50%);
+  background: var(--pf-lime); color: var(--pf-on-lime); font-weight: 800; font-size: .72rem;
+  letter-spacing: .12em; text-transform: uppercase; padding: .25rem .9rem; border-radius: 99px;
+}
+.price { font-family: var(--pf-head); font-size: 3.2rem; color: var(--pf-lime); line-height: 1; }
+.price small { font-family: var(--bs-body-font-family); font-size: .9rem; color: var(--pf-muted); }
+.checks { list-style: none; padding: 0; margin: 1.2rem 0 1.5rem; }
+.checks li { padding: .35rem 0; color: var(--pf-muted); }
+.checks li::before { content: "\F26A"; font-family: "bootstrap-icons"; color: var(--pf-lime); margin-right: .55rem; }
+
+/* Testimonials */
+.quote-card { max-width: 760px; margin: auto; text-align: center; padding: 2.2rem; }
+.quote-card p { font-size: 1.2rem; color: var(--pf-text); }
+.stars { color: #ffc83d; letter-spacing: .15em; }
+[data-bs-theme="light"] .carousel-control-prev-icon, [data-bs-theme="light"] .carousel-control-next-icon { filter: invert(1); }
+.carousel-control-prev, .carousel-control-next { opacity: .8; width: 8%; }
+.carousel-indicators [data-bs-target] { background-color: var(--pf-lime); opacity: .35; }
+.carousel-indicators .active { opacity: 1; }
+
+/* Accordion */
+.accordion {
+  --bs-accordion-bg: var(--pf-card); --bs-accordion-color: var(--pf-text);
+  --bs-accordion-border-color: var(--pf-line);
+  --bs-accordion-btn-bg: var(--pf-card); --bs-accordion-btn-color: var(--pf-text);
+  --bs-accordion-active-bg: var(--pf-card); --bs-accordion-active-color: var(--pf-lime);
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 .2rem color-mix(in srgb, var(--pf-lime) 30%, transparent);
+}
+[data-bs-theme="dark"] .accordion-button::after { filter: invert(1); }
+
+/* CTA band */
+.band {
+  text-align: center; padding: 70px 5vw;
+  background: linear-gradient(120deg, var(--pf-lime), var(--pf-lime-dark)); color: var(--pf-on-lime);
+}
+.band h2 { color: var(--pf-on-lime); }
+.band p { max-width: 520px; margin: 0 auto 1.4rem; opacity: .85; }
+.band .btn { background: var(--pf-on-lime); color: var(--pf-lime); border-color: var(--pf-on-lime); font-weight: 700; }
+[data-bs-theme="light"] .band { color: #fff; }
+[data-bs-theme="light"] .band .btn { background: #fff; color: var(--pf-lime-dark); border-color: #fff; }
+
+/* Footer */
+.footer { background: var(--pf-bg-2); border-top: 1px solid var(--pf-line); padding: 60px 0 24px; }
+.footer h4 { font-size: 1.25rem; margin-bottom: 1rem; }
+.footer ul { list-style: none; padding: 0; margin: 0; }
+.footer li { margin-bottom: .45rem; color: var(--pf-muted); }
+.footer a { color: var(--pf-muted); }
+.footer a:hover { color: var(--pf-lime); }
+.social a {
+  display: inline-grid; place-items: center; width: 38px; height: 38px; margin-right: 6px;
+  border: 1px solid var(--pf-line); border-radius: 50%;
+}
+.copy { border-top: 1px solid var(--pf-line); margin-top: 2rem; padding-top: 1.2rem; color: var(--pf-muted); font-size: .88rem; }
+
+/* ---------- 6. COMPONENTS ---------- */
+/* Filters */
+.filter-btn { border-radius: 99px; border: 1px solid var(--pf-line); background: transparent; color: var(--pf-muted); padding: .4rem 1.1rem; font-weight: 600; }
+.filter-btn:hover { border-color: var(--pf-lime); color: var(--pf-lime); }
+.filter-btn.active { background: var(--pf-lime); border-color: var(--pf-lime); color: var(--pf-on-lime); }
+
+/* Forms */
+.form-control, .form-select {
+  background-color: var(--pf-card); border-color: var(--pf-line); color: var(--pf-text);
+}
+.form-control:focus, .form-select:focus {
+  background-color: var(--pf-card); color: var(--pf-text);
+  border-color: var(--pf-lime); box-shadow: 0 0 0 .2rem color-mix(in srgb, var(--pf-lime) 25%, transparent);
+}
+.form-control::placeholder { color: var(--pf-muted); opacity: .7; }
+.form-check-input:checked { background-color: var(--pf-lime); border-color: var(--pf-lime); }
+.form-label { font-weight: 600; font-size: .9rem; }
+.panel { background: var(--pf-card); border: 1px solid var(--pf-line); border-radius: 16px; padding: 2rem; }
+.modal-content, .toast { background: var(--pf-card); border: 1px solid var(--pf-line); color: var(--pf-text); }
+
+/* BMI result */
+.bmi-result { min-height: 3rem; font-weight: 700; font-size: 1.15rem; }
+.bmi-bar { height: 10px; border-radius: 6px; background: linear-gradient(90deg, #4aa3ff 0 18.5%, #5ed26f 18.5% 50%, #ffc83d 50% 70%, #ff5a5a 70% 100%); position: relative; }
+.bmi-bar i { position: absolute; top: -5px; width: 4px; height: 20px; background: var(--pf-text); border-radius: 2px; transition: left .4s; }
+
+/* Booking list */
+.booking-item { background: var(--pf-bg-2); border: 1px solid var(--pf-line); border-radius: 12px; padding: .9rem 1rem; }
+
+/* Table */
+.table-pf { --bs-table-bg: var(--pf-card); --bs-table-color: var(--pf-text); --bs-table-border-color: var(--pf-line); --bs-table-hover-bg: color-mix(in srgb, var(--pf-lime) 8%, var(--pf-card)); }
+.table-pf thead th { font-family: var(--pf-head); text-transform: uppercase; letter-spacing: .06em; font-size: 1.05rem; color: var(--pf-lime); }
+
+/* Back-to-top */
+#toTop {
+  position: fixed; right: 20px; bottom: 20px; width: 46px; height: 46px; border-radius: 50%;
+  border: 0; background: var(--pf-lime); color: var(--pf-on-lime); font-size: 1.2rem;
+  opacity: 0; pointer-events: none; transition: opacity .3s, transform .3s; z-index: 40;
+}
+#toTop.show { opacity: 1; pointer-events: auto; }
+#toTop:hover { transform: translateY(-3px); }
+
+/* Data-load error */
+.load-error { border: 1px dashed var(--pf-orange); border-radius: 12px; padding: 1.2rem; color: var(--pf-muted); }
+
+/* 404 */
+.err-code { font-family: var(--pf-head); font-size: clamp(6rem, 20vw, 12rem); line-height: 1; color: var(--pf-lime); }
+
+/* ---------- 7. UTILITIES & ANIMATION ---------- */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .hero-art img { animation: none; }
+  html { scroll-behavior: auto; }
+}
+@media (max-width: 575.98px) {
+  .section { padding: 60px 0; }
+  .hero { padding: 60px 0 40px; }
+}
+.footer .brand, .footer .brand:hover { color: var(--pf-text); }

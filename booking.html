@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Class | PulseForge Fitness Studio</title>
+  <meta name="description" content="Reserve your free class at PulseForge Fitness Studio.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <script>try{document.documentElement.setAttribute("data-bs-theme",localStorage.getItem("pf-theme")||"dark")}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="booking">
+  <div id="site-header"></div>
+
+  <section class="banner"><div class="container">
+    <h1>Book a Class</h1>
+    <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Book a Class</li></ol></nav>
+  </div></section>
+
+  <main>
+  <section class="section"><div class="container"><div class="row g-4 g-lg-5">
+    <div class="col-lg-7">
+      <span class="kicker">Reserve your spot</span><h2>Book a <em>class</em></h2>
+      <p class="sub mb-4">Fill in the form and we'll hold your place. Your first class is free.</p>
+      <div id="formError"></div>
+      <form id="bookingForm" class="panel" novalidate>
+        <div class="row g-3">
+          <div class="col-md-6"><label class="form-label" for="fullName">Full name</label>
+            <input class="form-control" id="fullName" name="fullName" required minlength="2" autocomplete="name">
+            <div class="invalid-feedback">Please enter your name.</div></div>
+          <div class="col-md-6"><label class="form-label" for="email">Email</label>
+            <input class="form-control" id="email" name="email" type="email" required autocomplete="email">
+            <div class="invalid-feedback">Enter a valid email address.</div></div>
+          <div class="col-md-6"><label class="form-label" for="phone">Phone</label>
+            <input class="form-control" id="phone" name="phone" type="tel" required pattern="[0-9+\s\-]{8,15}" autocomplete="tel" placeholder="98765 43210">
+            <div class="invalid-feedback">Enter 8–15 digits.</div></div>
+          <div class="col-md-6"><label class="form-label" for="classId">Class</label>
+            <select class="form-select" id="classId" name="classId" required></select>
+            <div class="invalid-feedback">Please choose a class.</div></div>
+          <div class="col-md-6"><label class="form-label" for="date">Date</label>
+            <input class="form-control" id="date" name="date" type="date" required>
+            <div class="invalid-feedback" id="dateFeedback">Please pick a date.</div></div>
+          <div class="col-md-6"><label class="form-label" for="plan">Interested in a plan? <span class="text-muted fw-normal">(optional)</span></label>
+            <select class="form-select" id="plan" name="plan"></select></div>
+          <div class="col-12"><label class="form-label" for="notes">Notes <span class="text-muted fw-normal">(injuries, goals…)</span></label>
+            <textarea class="form-control" id="notes" name="notes" rows="3"></textarea></div>
+          <div class="col-12"><div class="form-check">
+            <input class="form-check-input" type="checkbox" id="terms" required>
+            <label class="form-check-label" for="terms">I'm fit to exercise and agree to the studio rules.</label>
+            <div class="invalid-feedback">Please accept to continue.</div></div></div>
+          <div class="col-12"><button class="btn btn-lime btn-lg" type="submit"><i class="bi bi-calendar-check me-2"></i>Confirm booking</button></div>
+        </div>
+      </form>
+    </div>
+    <div class="col-lg-5">
+      <div class="panel">
+        <h3 class="fs-3 mb-3"><i class="bi bi-journal-check me-2 text-success"></i>My bookings</h3>
+        <div id="myBookings"></div>
+        <p class="small text-muted mt-3 mb-0">Saved in your browser (localStorage) for this demo. Connect a backend to store them for real.</p>
+      </div>
+    </div>
+  </div></div></section>
+
+  <div class="modal fade" id="okModal" tabindex="-1" aria-labelledby="okTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+      <div class="modal-header border-0"><h2 class="modal-title fs-2" id="okTitle"><i class="bi bi-check-circle-fill text-success me-2"></i>You're booked!</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer border-0"><button class="btn btn-lime" data-bs-dismiss="modal">Great</button></div>
+    </div></div>
+  </div>
+  </main>
+  <div id="site-footer"></div>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

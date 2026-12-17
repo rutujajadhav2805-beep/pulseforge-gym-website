@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Classes | PulseForge Fitness Studio</title>
+  <meta name="description" content="Browse and filter the PulseForge weekly class schedule: strength, cardio, yoga and more.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <script>try{document.documentElement.setAttribute("data-bs-theme",localStorage.getItem("pf-theme")||"dark")}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="classes">
+  <div id="site-header"></div>
+
+  <section class="banner"><div class="container">
+    <h1>Classes</h1>
+    <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Classes</li></ol></nav>
+  </div></section>
+
+  <main>
+  <section class="section"><div class="container">
+    <div class="text-center mb-4"><span class="kicker">Weekly timetable</span><h2>Class <em>schedule</em></h2>
+      <p class="sub">Pick your favourite style and book your spot. Spaces are limited per class.</p></div>
+
+    <div class="row g-3 align-items-center justify-content-between mb-2">
+      <div class="col-lg-auto d-flex flex-wrap gap-2" role="group" aria-label="Filter by category">
+        <button type="button" class="filter-btn active" data-f="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-f="strength" aria-pressed="false">Strength</button>
+        <button type="button" class="filter-btn" data-f="cardio" aria-pressed="false">Cardio</button>
+        <button type="button" class="filter-btn" data-f="mind" aria-pressed="false">Mind &amp; Body</button>
+      </div>
+      <div class="col-lg-6"><div class="row g-2">
+        <div class="col-8"><label class="visually-hidden" for="search">Search classes</label>
+          <input id="search" type="search" class="form-control" placeholder="Search class, coach or level…"></div>
+        <div class="col-4"><label class="visually-hidden" for="daySel">Day</label>
+          <select id="daySel" class="form-select"><option value="all">Any day</option>
+            <option>Mon</option><option>Tue</option><option>Wed</option><option>Thu</option><option>Fri</option><option>Sat</option><option>Sun</option></select></div>
+      </div></div>
+    </div>
+    <p class="text-muted small mb-4" id="count" aria-live="polite"></p>
+
+    <div class="row g-4" id="classGrid"></div>
+
+    <h3 class="mt-5 mb-3 fs-2">Full timetable</h3>
+    <div class="table-responsive rounded-3 border" style="border-color:var(--pf-line)!important">
+      <table class="table table-pf table-hover align-middle mb-0" id="schedule">
+        <thead><tr><th>Days</th><th>Time</th><th>Class</th><th>Coach</th><th>Length</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div></section>
+
+  <section class="band">
+    <h2>Your first class is on us</h2>
+    <p>Try any group class free this week. No contract, no pressure, just good energy.</p>
+    <a class="btn btn-lg" href="booking.html">Claim free class</a>
+  </section>
+  </main>
+  <div id="site-footer"></div>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/classes.js"></script>
+</body>
+</html>

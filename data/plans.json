@@ -1,0 +1,8 @@
+[
+  { "id": "starter", "name": "Starter", "monthly": 1499, "yearly": 1199, "popular": false,
+    "features": ["8 group classes / month", "Open gym access (off-peak)", "Free body assessment"] },
+  { "id": "pro", "name": "Pro", "monthly": 2499, "yearly": 1999, "popular": true,
+    "features": ["Unlimited group classes", "Open gym access, all hours", "Monthly progress review", "1 nutrition consult"] },
+  { "id": "elite", "name": "Elite", "monthly": 5999, "yearly": 4799, "popular": false,
+    "features": ["Everything in Pro", "8 personal training sessions", "Custom nutrition plan", "Priority booking"] }
+]

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | PulseForge Fitness Studio</title>
+  <meta name="description" content="Strength, cardio and yoga classes with expert coaches. Book your free class today.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <script>try{document.documentElement.setAttribute("data-bs-theme",localStorage.getItem("pf-theme")||"dark")}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+
+  <main>
+  <section class="hero"><div class="container"><div class="row align-items-center g-4 g-lg-5">
+    <div class="col-lg-6">
+      <span class="kicker">Fitness Studio</span>
+      <h1>Build your <em>strongest</em> self</h1>
+      <p class="lead my-4">Expert coaching, high-energy classes and a community that shows up for you. Whether you are starting out or levelling up, there is a place for you here.</p>
+      <div class="d-flex flex-wrap gap-3 mb-5">
+        <a class="btn btn-lime btn-lg" href="booking.html">Book a free class</a>
+        <a class="btn btn-outline-lime btn-lg" href="classes.html">View schedule</a>
+      </div>
+      <div class="row text-start" id="heroStats"></div>
+    </div>
+    <div class="col-lg-6 hero-art text-center"><img src="images/hero.svg" alt="Dumbbell and heartbeat illustration" class="img-fluid" width="520" height="460"></div>
+  </div></div></section>
+
+  <section class="section section-alt"><div class="container">
+    <div class="text-center mb-5"><span class="kicker">What we offer</span><h2>Train with <em>purpose</em></h2>
+      <p class="sub">Everything you need to see real results, without the guesswork.</p></div>
+    <div class="row g-4" id="services"></div>
+  </div></section>
+
+  <section class="section"><div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 gap-3">
+      <div><span class="kicker">Popular right now</span><h2 class="mb-0">Featured <em>classes</em></h2></div>
+      <a class="btn btn-outline-lime" href="classes.html">All classes <i class="bi bi-arrow-right"></i></a>
+    </div>
+    <div class="row g-4" id="featuredClasses"></div>
+  </div></section>
+
+  <section class="section section-alt" id="tools"><div class="container"><div class="row g-4 g-lg-4 g-lg-5 align-items-center">
+    <div class="col-lg-5">
+      <span class="kicker">Free tool</span><h2>Check your <em>BMI</em></h2>
+      <p class="sub">A quick starting point. Pair it with a body assessment from our coaches for the full picture.</p>
+    </div>
+    <div class="col-lg-7"><div class="panel">
+      <form id="bmiForm" novalidate>
+        <div class="row g-3">
+          <div class="col-6 col-md-3"><label class="form-label" for="height">Height (cm)</label>
+            <input class="form-control" id="height" name="height" type="number" min="100" max="250" required placeholder="170"><div class="invalid-feedback">100–250 cm</div></div>
+          <div class="col-6 col-md-3"><label class="form-label" for="weight">Weight (kg)</label>
+            <input class="form-control" id="weight" name="weight" type="number" min="25" max="300" step="0.1" required placeholder="68"><div class="invalid-feedback">25–300 kg</div></div>
+          <div class="col-6 col-md-3"><label class="form-label" for="age">Age</label>
+            <input class="form-control" id="age" name="age" type="number" min="14" max="90" required placeholder="28"><div class="invalid-feedback">14–90</div></div>
+          <div class="col-6 col-md-3"><label class="form-label" for="gender">Gender</label>
+            <select class="form-select" id="gender" name="gender"><option value="male">Male</option><option value="female">Female</option></select></div>
+        </div>
+        <div class="d-flex gap-2 mt-3"><button class="btn btn-lime" type="submit">Calculate</button><button class="btn btn-outline-secondary" type="reset">Reset</button></div>
+        <div class="bmi-result mt-3" id="bmiOut" aria-live="polite"></div>
+        <div class="bmi-bar mt-2" aria-hidden="true"><i id="bmiMarker" style="left:0%"></i></div>
+        <div class="d-flex justify-content-between small text-muted mt-1" aria-hidden="true"><span>Under</span><span>Healthy</span><span>Over</span><span>Obese</span></div>
+      </form>
+    </div></div>
+  </div></div></section>
+
+  <section class="section"><div class="container">
+    <div class="text-center mb-4"><span class="kicker">Testimonials</span><h2>What members <em>say</em></h2></div>
+    <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6000">
+      <div class="carousel-indicators" id="reviewDots" style="position:static;margin:0 0 1rem"></div>
+      <div class="carousel-inner" id="reviewSlides"></div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#reviewCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span></button>
+      <button class="carousel-control-next" type="button" data-bs-target="#reviewCarousel" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span></button>
+    </div>
+  </div></section>
+
+  <section class="band">
+    <h2>Your first class is on us</h2>
+    <p>Try any group class free this week. No contract, no pressure, just good energy.</p>
+    <a class="btn btn-lg" href="booking.html">Claim free class</a>
+  </section>
+  </main>
+  <div id="site-footer"></div>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/calculator.js"></script>
+</body>
+</html>

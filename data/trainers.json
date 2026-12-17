@@ -1,0 +1,10 @@
+[
+  { "id": "arjun", "name": "Arjun Mehta", "role": "Head Strength Coach", "experience": 10, "image": "images/trainers/arjun.svg",
+    "bio": "10 years coaching powerlifting and functional strength.", "specialties": ["Powerlifting", "Functional strength", "Form correction"] },
+  { "id": "meera", "name": "Meera Joshi", "role": "Yoga & Mobility Lead", "experience": 8, "image": "images/trainers/meera.svg",
+    "bio": "500-hour certified yoga teacher focused on recovery.", "specialties": ["Hatha & Vinyasa", "Mobility", "Stress relief"] },
+  { "id": "kabir", "name": "Kabir Shah", "role": "HIIT & Boxing Coach", "experience": 7, "image": "images/trainers/kabir.svg",
+    "bio": "Former state boxer who loves high-energy conditioning.", "specialties": ["HIIT", "Boxing", "Fat loss"] },
+  { "id": "neha", "name": "Neha Patil", "role": "Nutrition & Dance Fitness", "experience": 6, "image": "images/trainers/neha.svg",
+    "bio": "Certified dietitian and Zumba instructor.", "specialties": ["Zumba", "Meal planning", "Weight management"] }
+]
